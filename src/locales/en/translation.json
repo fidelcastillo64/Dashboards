@@ -1,0 +1,12 @@
+{
+    "Header": {
+        "Titulo": "My Dashboards",
+        "Idioma": "Language"
+    },
+    "sidebar": {
+        "titulo": "Menu",
+        "Inicio": "Home",
+        "Configuración": "Settings",
+        "Informes": "Reports"
+    }
+}

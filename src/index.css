@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@layer base {
+  :root {
+    --text: #1a1a1a;
+    --background: #e4e9f6;
+    --primary: #c2cbe0;
+    --secondary: #6b91eb;
+    --secondary-text: #000000;
+    --accent: #0d49d3;
+    --text-bg: #ffffff;
+    --border: rgba(0, 0, 0, 0.1);
+    --text-gray: #6b7280;
+    --hover: #9c9c9c;
+    --hover-text: #ffffff;
+  }
+  .dark {
+    --text: #dfe4f1;
+    --background: #090e1b;
+    --primary: #1f283d;
+    --secondary: #143b94;
+    --secondary-text: #ffffff;
+    --accent: #2c67f2;
+    --text-bg: #1f283d;
+    --border: rgba(255, 255, 255, 0.1);
+    --text-gray: #4b5563;
+    --hover: #1f283d;
+    --hover-text: #ffffff;
+  }
+
+}
